@@ -47,6 +47,8 @@
 
 
 
+# for accessing the array using [:]
+
 ###### Dynamic array source code ######
 
 
